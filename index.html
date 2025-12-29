@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Queridos Doces</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="./css/style.css" />
+</head>
+
+<body>
+  <div id="container">
+
+    <!-- PERFIL -->
+    <div id="profile">
+      <img src="./img/queridos-doces.png" alt="Queridos Doces" />
+      <p>@QueridosDoces</p>
+    </div>
+
+    <!-- MENU -->
+    <ul>
+      <li>
+        <a href="#">Conheça nosso cardápio</a>
+      </li>
+
+      <li>
+        <a href="https://wa.me/5581986646251" target="_blank">
+          Acesse nosso WhatsApp
+        </a>
+      </li>
+
+      <li>
+        <a href="#" onclick="mostrarSobreNos()">Sobre nós</a>
+      </li>
+
+      <li>
+        <a href="#">Redes sociais</a>
+      </li>
+    </ul>
+
+    <!-- SOBRE NÓS -->
+    <section id="sobre-nos" class="escondido">
+      <h2>Sobre nós</h2>
+      <p>
+        A Queridos Doces nasceu de um carinho especial: nossos amigos sempre nos chamaram
+        de “queridos”, e esse apelido acabou virando o nome perfeito para algo feito com
+        tanto amor. <br /><br />
+        Cada doce é preparado com cuidado, sabor e aquele toque caseiro que abraça o
+        coração. Nossa missão é adoçar momentos e transformar pequenos gestos em memórias
+        deliciosas. 🍬💖
+      </p>
+    </section>
+
+    <!-- REDES SOCIAIS -->
+    <div id="social-links">
+      <a href="https://www.instagram.com/maarialyce/" target="_blank">
+        <ion-icon name="logo-instagram"></ion-icon>
+      </a>
+      <a href="https://wa.me/5581986646251" target="_blank">
+        <ion-icon name="logo-whatsapp"></ion-icon>
+      </a>
+    </div>
+
+    <!-- RODAPÉ -->
+    <footer>
+      Feito com ♥ por <strong>Queridos Doces</strong>
+    </footer>
+
+  </div>
+
+  <!-- ÍCONES -->
+  <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+  <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+
+  <!-- SCRIPT -->
+  <script>
+    function mostrarSobreNos() {
+      const secao = document.getElementById("sobre-nos");
+      secao.classList.toggle("escondido");
+    }
+  </script>
+
+</body>
+</html>
